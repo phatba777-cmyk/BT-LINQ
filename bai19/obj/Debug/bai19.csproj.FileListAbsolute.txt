@@ -1,0 +1,7 @@
+E:\bai19\bin\Debug\bai19.exe.config
+E:\bai19\bin\Debug\bai19.exe
+E:\bai19\bin\Debug\bai19.pdb
+E:\bai19\obj\Debug\bai19.csproj.AssemblyReference.cache
+E:\bai19\obj\Debug\bai19.csproj.CoreCompileInputs.cache
+E:\bai19\obj\Debug\bai19.exe
+E:\bai19\obj\Debug\bai19.pdb

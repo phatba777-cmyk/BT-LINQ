@@ -1,0 +1,7 @@
+E:\bai 6\bin\Debug\bai 6.exe.config
+E:\bai 6\bin\Debug\bai 6.exe
+E:\bai 6\bin\Debug\bai 6.pdb
+E:\bai 6\obj\Debug\bai 6.csproj.AssemblyReference.cache
+E:\bai 6\obj\Debug\bai 6.csproj.CoreCompileInputs.cache
+E:\bai 6\obj\Debug\bai 6.exe
+E:\bai 6\obj\Debug\bai 6.pdb

@@ -1,0 +1,7 @@
+E:\bai3\bin\Debug\bai3.exe.config
+E:\bai3\bin\Debug\bai3.exe
+E:\bai3\bin\Debug\bai3.pdb
+E:\bai3\obj\Debug\bai3.csproj.AssemblyReference.cache
+E:\bai3\obj\Debug\bai3.csproj.CoreCompileInputs.cache
+E:\bai3\obj\Debug\bai3.exe
+E:\bai3\obj\Debug\bai3.pdb
